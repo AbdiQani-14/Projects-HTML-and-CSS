@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <style>
+        body {
+            margin: 0;
+            background-color: lightsalmon;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+        
+        nav {
+            display: flex;
+            justify-content: space-between;
+            margin-top: 30px;
+            background-color: green;
+        }
+        
+        nav img {
+            border-radius: 100%;
+        }
+        
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-top: 40px;
+            padding: 20px;
+        }
+        
+        .vv h1 {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: blue;
+            text-align: center;
+        }
+        
+        .vv p {
+            justify-content: center;
+            align-items: center;
+            display: flex;
+            margin: 20px;
+            padding: 8px;
+            font-size: 20px;
+        }
+        
+        .coures {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+        }
+        
+        .cours {
+            align-items: center;
+            border-radius: 15px;
+            width: 250;
+            background-color: #fff;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+            text-align: center;
+            margin-bottom: 30px;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        
+        .cours :hover {
+            transition: translate y (-10px);
+            box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2)
+        }
+        
+        .img-1 {
+            width: 100%;
+            height: 250px;
+            margin-bottom: 15px;
+            object-fit: cover;
+        }
+        
+        .hada {
+            color: white;
+            background-color: blue;
+            padding: 7px;
+            border-radius: 6px;
+            border: none;
+            margin-bottom: 50px;
+        }
+        
+        .hee {
+            font-size: 1.rem;
+            color: blue;
+            padding: 20px;
+        }
+        
+        .btn {
+            background-color: green;
+            border-radius: 30px;
+            margin-top: 20px;
+            border: none;
+            padding: 6px;
+            color: white;
+            font-size: 20px;
+        }
+        
+        .btn:hover {
+            background-color: lightsalmon;
+        }
+        
+        .ai {
+            text-align: center;
+            font-size: 1rem;
+        }
+        
+        @media screen and (max-width: 665px) {
+            body {
+                flex-direction: column;
+            }
+            .coures {
+                flex-direction: column;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <nav>
+
+        <img src="https://static.vecteezy.com/system/resources/previews/014/662/636/original/technology-logo-design-with-modern-creative-concept-vector.jpg" width="200" height="200">
+
+        <a href="#"> HOME</a>
+        <a href="#"> About</a>
+        <a href="#"> Courses</a>
+        <a href="#"> Contact</a>
+    </nav>
+    <section class="vv">
+        <h1> ku soo dhawoow websiteka </h1>
+        <p>Technology is the practical use of science, machines, and tools to solve problems and make daily life easier.</p>
+    </section>
+    <div class="coures">
+        <div class="cours">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT052YgBDl8UsT9US77ln3N_vIStSoBW3HWeFhFKjJtfA&s=10" class="img-1">
+            <div class="inter">
+                <h2 class="hee">AI courses</h2>
+
+                <p class="ai">courses waxaad ku baranysaa barshada ai gernete</p>
+                <span class="hada">Hada dalbo</span>
+                <br>
+                <button class="btn">$4  Discount</button>
+            </div>
+        </div>
+
+
+
+        <div class="cours">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSZw5-_o3eyq4suKuPQiTBbv0wgiMQcxyrIBX_6nU-bbA&s=10" class="img-1">
+            <div class="inter">
+                <h2 class="hee">Cypersecurty courses</h2>
+
+                <p class="ai">courses waxaad ku baranysaa barshada aming internterka</p>
+                <span class="hada">Hada dalbo</span>
+                <br>
+                <button class="btn"> $10 Discount</button>
+            </div>
+        </div>
+
+
+        <div class="cours">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSwe68XKojisCKaimvpOvex1vwtLimTHAKf3jhrKmFHpQ&s=10" class="img-1">
+            <div class="inter">
+                <h2 class="hee">React js courses</h2>
+
+                <p class="ai">courses waxaad ku baranysaa barshada barashad programmingka </p>
+                <span class="hada">Hada dalbo</span>
+                <br>
+                <button class="btn">$6  Discount</button>
+            </div>
+
+        </div>
+
+    </div>
+</body>
+
+</html>
