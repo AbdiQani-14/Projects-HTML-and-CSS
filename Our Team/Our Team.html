@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+
+<head lang="en">
+
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Our team section</title>
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css" integrity="sha512-QeR2VH+lsBE5LSAe1Q5EnTBbe7XTBubt8dG93Y7gidSgdMCr8nVqKcfKAMyN96SV8KDbZVTDXChatu5G2KQGzg==" crossorigin="anonymous" referrerpolicy="no-referrer"> /
+        <style>
+            body {
+                margin: 0;
+                font-family: Arial, Helvetica, sans-serif;
+                line-height: 1.6;
+                background-color: #f8f9fa;
+                color: #333;
+            }
+            
+            .team-section {
+                margin: 50px auto;
+                max-width: 1200px;
+                padding: 20px;
+                text-align: center;
+            }
+            
+            .team-section h1 {
+                font-size: 2.5rem;
+                margin: 0 0 40px;
+                color: #333;
+            }
+            
+            .team-section p {
+                font-size: 1rem;
+                color: #444;
+                margin: 0 0 40px;
+            }
+            
+            .team-members {
+                display: flex;
+                justify-content: center;
+                gap: 30px;
+                flex-wrap: nowrap;
+            }
+            
+            .team-member {
+                background-color: #ffff;
+                padding: 20px;
+                border-radius: 10px;
+                box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+                width: 250;
+                text-align: center;
+                transition: transform 0.3s, box-shadow 0.3s ease;
+                position: relative;
+                overflow: hidden;
+            }
+            
+            .team-member:hover {
+                transform: translate(-10px);
+                box-shadow: 0 4px 16px rgba(0, 0, 0, 0.2);
+            }
+            
+            .prof-img {
+                width: 150px;
+                height: 150px;
+                border-radius: 50%;
+                border: 4px solid #007bff;
+                transition: border-color 0.3s ease;
+            }
+            
+            .team-member:hover .prof-img {
+                border-color: #0056b3;
+            }
+            
+            .team-member {
+                font-size: 1.5rem;
+                margin: 0 0 5px;
+                color: #444;
+            }
+            
+            .team-member .role {
+                font-size: 1rem;
+                color: #007bff;
+                margin: 0 0 15px;
+            }
+            
+            .social-links a {
+                color: #007bff;
+                font-size: 1.2rem;
+                text-decoration: none;
+                transition: color 0.3s ease;
+            }
+            
+            .social-links a:hover {
+                color: #0056b3;
+            }
+            
+            .bio {
+                font-size: 0.9rem;
+                margin: 0;
+                color: #666;
+                opacity: 0;
+                transform: translateY(20px);
+                transition: opacity 0.3s ease, transform 0.3s ease;
+            }
+            
+            .team-member:hover .bio {
+                opacity: 1;
+                transition: translateY(0);
+            }
+        </style>
+    </head>
+
+    <body>
+        <div class="team-section">
+            <h1>Our Team</h1>
+            <p>Meet the talent individuals behind the success.</p>
+            <!--tem memeber 2-->
+            <div class="team-members">
+                <div class="team-member"><img src="https://avatars.githubusercontent.com/u/299238773?s=60&v=4" class="prof-img">
+                    <h2>Mr Abdiqani</h2>
+                    <p class="role ">CEO </p>
+                    <div class="social-links">
+                        <a href="#">
+                            <i class="fa-brands fa-facebook"></i></a>
+                        <a href="#"><i class="fa-brands fa-square-twitter"></i></a>
+                        <a href=""><i class="fa-brands fa-linkedin"></i></a>
+                    </div>
+                    <p class="bio">Mr Abdiqani is the vesionary leader of our company, driving innovation and growth</p>
+                </div>
+                <div class="team-member"><img src="https://avatars.githubusercontent.com/u/299238773?s=60&v=4" class="prof-img">
+                    <h2>Mr Abdi</h2>
+                    <p class="role ">Manager </p>
+                    <div class="social-links"><a href="#"><i class="fa-brands fa-facebook"></i></a>
+                        <a href="#"><i class="fa-brands fa-square-twitter"></i></a>
+                        <a href=""><i class="fa-brands fa-linkedin"></i></a></div>
+                    <p class="bio">Mr Abdi is the vesionary leader of our company, driving innovation and growth</p>
+                </div>
+
+
+                <div class="team-member">
+                    <img src="https://avatars.githubusercontent.com/u/299238773?s=60&v=4" class="prof-img">
+                    <h2>Mr jamal</h2>
+                    <p class="role ">Cashier </p>
+                    <div class="social-links">
+                        <a href="#">
+                            <i class="fa-brands fa-facebook"></i></a><a href="#"><i class="fa-brands fa-square-twitter"></i></a>
+                        <a href=""><i class="fa-brands fa-linkedin"></i></a></div>
+                    <p class="bio">Mr jamal is the vesionary leader of our company, driving innovation and growth</p>
+                </div>
+                <!--TM3-->
+            </div>
+        </div>
+    </body>
+
+    </html>

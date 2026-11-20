@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <div class="container">
+        <div class="header">
+
+            <h1>Dashboard UI Template in HT</h1>
+
+
+            <p>HTML/CSS/J Application</p>
+        </div>
+
+
+
+        <div class="cards">
+            <div class="card">
+                <h2>Collopsible
+                </h2>
+                <h4>2,841</h4>
+                <p>Active Users</p>
+            </div>
+
+            <div class="card">
+                <h2>Stats summary cards</h2>
+                <h4>14.3k</h4>
+                <p>Dowlaods</p>
+            </div>
+
+            <div class="card">
+                <h2>Sartable data table</h2>
+                <h4>5632</h4>
+                <p>achivemt</p>
+            </div>
+            <div class="card">
+                <h2>Chart.js Charts</h2>
+                <h4>4.8/5</h4>
+                <p>Rating</p>
+            </div>
+        </div>
+        <style>
+                body {
+                margin: 0;
+                box-sizing: border-box;
+                font-family: sans-serif;
+                background-color: white;
+            }
+            
+            .container {
+                margin: 20px;
+                padding: 10px;
+            }
+            
+            .header {
+                display: flex;
+                background-color: orange;
+                justify-content: center;
+                align-items: center;
+                gap: 10px;
+            }
+            
+            .header h1 {
+                margin-top: 20px;
+                display: flex;
+            }
+            
+            .header p {
+                text-align: center;
+                display: flex;
+                text-align: center;
+                color: black;
+            }
+                /* } */
+                .cards {
+                    display: flex;
+                    gap: 30px;
+                    background-color: #ffff;
+                    justify-content: space-between;
+                }
+                .card {
+                    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+                    padding: 10px;
+                    margin: 20px;
+                    border-radius: 40px;
+                    flex-direction: column;
+                }
+                .card h2 {
+                    font-size: 1.6rem;
+                }
+                .card h4 {
+                    font-size: 1rem;
+                    text-align: center;
+                }
+                .card p {
+                    font-size: 0.8rem;
+                    text-align: center;
+                }
+                @media(max-width: 665px) {
+                    .container {
+                        flex-direction: column-reverse;
+                    }
+                    .cards {
+                        flex-direction: column;
+                    }
+                }
+        </style>
+
+
+</body>
+
+</html>

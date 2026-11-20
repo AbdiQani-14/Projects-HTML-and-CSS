@@ -1,0 +1,178 @@
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fitness milestone time</title>
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css" integrity="sha512-QeR2VH+lsBE5LSAe1Q5EnTBbe7XTBubt8dG93Y7gidSgdMCr8nVqKcfKAMyN96SV8KDbZVTDXChatu5G2KQGzg==" crossorigin="anonymous" referrerpolicy="no-referrer">
+</head>
+
+<body>
+    <div class="timeline-container">
+        <h1>Fitness milestone</h1>
+        <div class="timeline">
+            <!--milestone 1-->
+            <div class="milestone complete">
+                <div class="badge">
+                    <i class="fa-solid fa-trophy"></i>
+                </div>
+                <div class="content">
+                    <h2>First work out </h2>
+                    <p>Complete your first work out season</p>
+                    <span class="date">nov 16 2026</span>
+                </div>
+            </div>
+            <!--milestone 2-->
+            <div class="milestone complete">
+                <div class="badge">
+                    <i class="fa-solid fa-dumbbell"></i>
+                </div>
+                <div class="content">
+                    <h2>10 work out </h2>
+                    <p>Complete 10 work sasion</p>
+                    <span class="date">nov 16 2026</span>
+                </div>
+            </div>
+            <!--milestone 3-->
+            <div class="milestone completed">
+                <div class="badge">
+                    <i class="fa-solid fa-person-running"></i>
+                </div>
+
+                <div class="content">
+                    <h2> Run 5k </h2>
+                    <p>Complete 5k run</p>
+                    <span class="date">upcoming</span>
+                </div>
+            </div>
+            <!--milestone 4-->
+            <div class="milestone completed ">
+                <div class="badge">
+                    <i class="fa-solid fa-weight-scale"></i>
+                </div>
+                <div class="content">
+                    <h2>Loss 5kg </h2>
+                    <p> Reach your wieght loss goal</p>
+                    <span class="date">upcoming</span>
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+
+    <style>
+        body {
+            background-color: #f8f9fa;
+            margin: 0;
+            font-family: sans-serif;
+            color: #333;
+            line-height: 1.6;
+        }
+        
+        .timeline-container {
+            max-width: 800px;
+            margin: 50px auto;
+            padding: 20px;
+            text-align: center;
+        }
+        
+        .timeline-container h1 {
+            font-size: 2.5rem;
+            color: #444;
+            margin: 0 0 40px;
+        }
+        /*time line */
+        
+        .timeline {
+            position: relative;
+            padding: 20px 0;
+        }
+        
+        .timeline::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 50%;
+            width: 4px;
+            height: 100%;
+            background: #007bff;
+            transform: translate(-50%);
+        }
+        
+        .milestone {}
+        
+        .milestone {
+            display: flex;
+            align-items: center;
+            margin-bottom: 40px;
+            position: relative;
+        }
+        
+        .milestone .complete .badge {
+            background: #28a748;
+            animation: bounce 0.5s ease-in-out;
+        }
+        
+        .badge {}
+        
+        .badge .milestone .complete .content h2 {
+            color: #28a745;
+        }
+        
+        .content h2 {
+            color: #28a745;
+        }
+        
+        .milestone .complete .content p {
+            color: #666;
+        }
+        
+        .milestone .badge {
+            width: 50px;
+            height: 50px;
+            background: #007bff;
+            border-radius: 50%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            color: white;
+            font-size: 1.5rem;
+            position: relative;
+            z-index: 2;
+        }
+        
+        .milestone .content {
+            flex: 1;
+            padding: 20px;
+            background: #fff;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            margin-left: 20px;
+            text-align: left;
+            position: relative;
+            z-index: 2;
+        }
+        
+        .milestone .content h2 {
+            font-size: 1.5rem;
+            margin: 0 0 10px;
+            color: #444;
+        }
+        
+        .milestone .content p {
+            font-size: 1rem;
+            margin: 0 0 10px;
+            color: #666;
+        }
+        
+        .milestone .content .date {
+            font-size: 0.9rem;
+            color: #444;
+        }
+    </style>
+
+</body>
+
+</html>

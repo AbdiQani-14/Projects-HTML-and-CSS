@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Question</title>
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css" integrity="sha512-QeR2VH+lsBE5LSAe1Q5EnTBbe7XTBubt8dG93Y7gidSgdMCr8nVqKcfKAMyN96SV8KDbZVTDXChatu5G2KQGzg==" crossorigin="anonymous" referrerpolicy="no-referrer">
+</head>
+
+<body>
+    <div class="faq-section">
+        <h1>Frequaitly asked question</h1>
+        <div class="faq-container">
+
+            <!--FQA1--->
+            <details class="faq-item">
+                <summary class="faq-question">
+                    Maxay muhiim u tahay barashada luuqadda Ingiriisiga?
+                    <i class="fa-solid fa-chevron-down"></i>
+                </summary>
+
+                <p class="answer">Waxay qofka u furtaa fursado waxbarasho, shaqo, isgaadhsiin iyo helitaanka aqoon caalami ah.</p>
+            </details>
+            <!--FQA2--->
+            <details class="faq-item">
+                <summary class="faq-question">
+                    Sidee qofku aqoontiisa u kordhin karaa?
+
+                    <i class="fa-solid fa-chevron-down"></i>
+                </summary>
+
+                <p class="answer">nuu akhriyo buugaag, qaato koorsooyin online ah, daawado casharro waxbarasho, isla markaana si joogto ah u sameeyo tababar.</p>
+            </details>
+            <!--FQA3--->
+            <details class="faq-item">
+                <summary class="faq-question">
+                    Maxaa waqtiga looga dhigayaa mid muhiim ah?
+
+                    <i class="fa-solid fa-chevron-down"></i>
+                </summary>
+
+                <p class="answer">Waqtigu waa hanti aan dib loo soo celin karin. Qofka si wanaagsan u maamula waqtigiisa wuxuu fursad u helaa inuu gaaro yoolalkiisa.</p>
+            </details>
+            <!--FQA4--->
+            <details class="faq-item">
+                <summary class="faq-question">
+                    Sidee looga gudbi karaa caajiska?
+
+                    <i class="fa-solid fa-chevron-down"></i>
+                </summary>
+
+                <p class="answer">In hawsha lagu bilaabo tallaabo yar, la sameeyo jadwal, lana xasuusto yoolka ugu weyn ee la doonayo in la gaaro.</p>
+            </details>
+        </div>
+    </div>
+    <style>
+        body {
+            margin: 0;
+            font-family: sans-serif;
+            color: #333;
+            line-height: 1.6;
+        }
+        
+        .faq-section {
+            width: 800px;
+            margin: 50px auto;
+            background-color: #fff;
+            border-radius: 10px;
+            padding: 20px;
+            box-shadow: 0 4px 8px rgba( 0, 0, 0, 0.1);
+        }
+        
+        .faq-section h1 {
+            font-size: 2rem;
+            margin: 0 0 20px;
+            color: #444;
+            text-align: center;
+        }
+        /*container fqa*/
+        
+        .faq-container {
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+        }
+        
+        .faq-item {
+            border: 1px solid#ddd;
+            border-radius: 5px;
+            overflow: hidden;
+            transition: all 0.3s ease;
+        }
+        
+        .faq-item[open] {
+            border-color: #007bff;
+        }
+        
+        .faq-question {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px;
+            color: #444;
+            font-size: 1.1rem;
+            cursor: pointer;
+            background: #f8f9fa;
+            transition: bakground 0.3s ease;
+        }
+        
+        .faq-question:hover {
+            background: #e9ecef;
+        }
+        
+        .faq-question i {
+            font-size: 1rem;
+            transition: transform 0.3 ease;
+        }
+        
+        .faq-item[open] .faq-question i {
+            transform: rotate(180deg);
+        }
+        
+        .answer {
+            padding: 15px;
+            font-size: 0.95rem;
+            color: #666;
+            background: #fff;
+            margin: 0;
+            border-top: 1px solid#eee;
+        }
+    </style>
+</body>
+
+</html>
