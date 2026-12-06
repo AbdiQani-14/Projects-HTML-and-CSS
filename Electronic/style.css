@@ -115,6 +115,10 @@
            margin: 10px 20px;
            width: 80%;
        }
+        .impr button:hover {
+background-color: rgb(237, 215, 21);
+       }
+
        
        h2 {
            text-align: center;
